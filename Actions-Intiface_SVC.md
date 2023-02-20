@@ -1,5 +1,5 @@
 ***
-[Home](https://github.com/thibmo/ChattyVibes/wiki/Home) / [Actions](https://github.com/thibmo/ChattyVibes/wiki/Actions) / Intiface / SendVibrateCommand
+[Home](https://github.com/thibmo/ChattyVibes/wiki/Home) / [Actions](https://github.com/thibmo/ChattyVibes/wiki/Actions) / Intiface / Send Vibrate Command
 ***
 
 Send a vibrate command to an Intiface connected device.
