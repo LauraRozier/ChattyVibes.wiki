@@ -18,5 +18,5 @@ Send a Get Channel State command to the Twitch API.
 6. R9K [Bool] Whether R9K, spam mitigation, is being applied to chat or not.
 7. Slow Mode [Int] The amount of Slow Mode seconds, -1 when not active.
 8. Emote Only [Bool] Whether Emote Only Mode is being applied to chat or not.
-9. Followers Only [Float] How long a user needs to be following to chat. -1 minute when not active.
+9. Followers Only [Float] How long a user needs to be following to chat. -1.0 when not active.
 10. Sub Only [Bool] Whether Subscriber Only Mode is being applied to chat or not.
