@@ -28,6 +28,8 @@ When calling an action, you tell the application to perform actions based on the
 * [Twitch / Send Reply](https://github.com/thibmo/ChattyVibes/wiki/Actions-Twitch_SendReply)
 * [Twitch / Send Whisper](https://github.com/thibmo/ChattyVibes/wiki/Actions-Twitch_SendWhisper)
 * [Twitch / Slow Mode](https://github.com/thibmo/ChattyVibes/wiki/Actions-Twitch_SlowMode)
+* [Twitch / Start Commercial](https://github.com/thibmo/ChattyVibes/wiki/Actions-Twitch_StartAds)
+* [Twitch / Subscribers Only Mode](https://github.com/thibmo/ChattyVibes/wiki/Actions-Twitch_SubOnlyMode)
 * [Twitch / Timeout User](https://github.com/thibmo/ChattyVibes/wiki/Actions-Twitch_TimeoutUser)
 * [Twitch / Unban User](https://github.com/thibmo/ChattyVibes/wiki/Actions-Twitch_UnbanUser)
 * [Twitch / Unmod User](https://github.com/thibmo/ChattyVibes/wiki/Actions-Twitch_UnmodUser)
