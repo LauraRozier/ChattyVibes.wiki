@@ -1,9 +1,8 @@
-***
 [Home](https://github.com/thibmo/ChattyVibes/wiki) / Branch
-***
 
 This category consists of two types, `Branches` and `Choices`.
 
+***
 ## Branch
 
 A Branch-node takes one condition input and one value input, depending on the condition the input value will be sent to either output `True` or `False`.
