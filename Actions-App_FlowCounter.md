@@ -15,4 +15,4 @@ This is a basic counter that counts the amount of times an event flow has been t
 
 * [Home](https://github.com/thibmo/ChattyVibes/wiki/Home)
 * [Actions](https://github.com/thibmo/ChattyVibes/wiki/Actions)
-  * [App/Flow Counter](https://github.com/thibmo/ChattyVibes/wiki/Actions-App_FlowCounter)
+  * App/Flow Counter
