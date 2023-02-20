@@ -1,6 +1,6 @@
 # Actions/Intiface/SendLinearCommand
 ***
-[Home](https://github.com/thibmo/ChattyVibes/wiki/Home) / [Actions](https://github.com/thibmo/ChattyVibes/wiki/Actions) / Intiface/Flow Counter
+[Home](https://github.com/thibmo/ChattyVibes/wiki/Home) / [Actions](https://github.com/thibmo/ChattyVibes/wiki/Actions) / Intiface/SendLinearCommand
 ***
 
 Send a linear, as in up and down motion, command to an Intiface connected device.  
