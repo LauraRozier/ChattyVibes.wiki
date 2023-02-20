@@ -1,9 +1,8 @@
-***
 [Home](https://github.com/thibmo/ChattyVibes/wiki/Home) / [Enum](https://github.com/thibmo/ChattyVibes/wiki/Enum) / SubscriptionPlan
-***
 
 Used for Twitch, indicates what tier a subscription is.
 
+***
 ## Possible values
 
 * NotSet
