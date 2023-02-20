@@ -1,4 +1,3 @@
-# Util/HUB - One To Many
 ***
 [Home](https://github.com/thibmo/ChattyVibes/wiki/Home) / [Util](https://github.com/thibmo/ChattyVibes/wiki/Util) / HUB - One To Many
 ***
