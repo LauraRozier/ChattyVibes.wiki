@@ -7,7 +7,7 @@ If there is anything you'd like to know, still, after reading through these page
 
 ## Node types
 
-* [Actions](https://github.com/thibmo/ChattyVibes/wiki/Actions/Home)
+* [Actions](https://github.com/thibmo/ChattyVibes/wiki/Actions)
   * [App/Flow Counter](https://github.com/thibmo/ChattyVibes/wiki/Actions/App_FlowCounter)
   * [Intiface/Send Linear Command](https://github.com/thibmo/ChattyVibes/wiki/Actions/Intiface_SLC)
   * [Intiface/Send Rotate Command](https://github.com/thibmo/ChattyVibes/wiki/Actions/Intiface_SRC)
