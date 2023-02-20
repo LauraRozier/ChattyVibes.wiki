@@ -11,4 +11,4 @@ Send a Get Moderators command to the Twitch API.
 
 **Outputs:**
 1. Flow Out [EventFlow]
-2. Moderators [Array<String>] The moderators of the requested channel.
+2. Moderators [Array\<String\>] The moderators of the requested channel.
