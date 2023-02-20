@@ -1,9 +1,8 @@
-***
 [Home](https://github.com/thibmo/ChattyVibes/wiki/Home) / [Enum](https://github.com/thibmo/ChattyVibes/wiki/Enum) / CommercialLength
-***
 
 Used for Twitch, indicates how long the commercial break should last for.
 
+***
 ## Possible values
 
 * Seconds30
