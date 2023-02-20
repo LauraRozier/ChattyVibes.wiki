@@ -1,4 +1,4 @@
-[Home](https://github.com/thibmo/ChattyVibes/wiki/Home) / [Actions](https://github.com/thibmo/ChattyVibes/wiki/Actions) / Twitch / Ban User
+[Home](https://github.com/thibmo/ChattyVibes/wiki/Home) / [Actions](https://github.com/thibmo/ChattyVibes/wiki/Actions) / Twitch / Clear Chat
 
 Send a Clear Chat command to the Twitch API.
 
