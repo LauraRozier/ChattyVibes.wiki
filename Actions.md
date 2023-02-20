@@ -1,4 +1,3 @@
-# Actions
 ***
 [Home](https://github.com/thibmo/ChattyVibes/wiki) / Actions
 ***
