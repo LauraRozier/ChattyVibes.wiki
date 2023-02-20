@@ -1,4 +1,3 @@
-# Time/Clock
 ***
 [Home](https://github.com/thibmo/ChattyVibes/wiki/Home) / [Time](https://github.com/thibmo/ChattyVibes/wiki/Time) / Clock
 ***
