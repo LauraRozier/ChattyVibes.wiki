@@ -5,7 +5,8 @@
 
 Used for Twitch, indicates what tier a subscription is.
 
-**Possible values:**
+## Possible values
+
 * NotSet
 * Prime
 * Tier1
