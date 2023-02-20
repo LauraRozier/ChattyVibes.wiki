@@ -9,7 +9,7 @@ Send a rotate command to an Intiface connected device.
 **Inputs:**
 1. Flow In [EventFlow]
 2. Device ID [UInt]
-3. Level [Float]
+3. Level [Float] Clamped between 0.0 and 1.0
 4. Clockwise [Bool]
 5. Duration in Miliseconds [Int]
 
