@@ -1,6 +1,6 @@
 # Util/Comment
 ***
-[Home](https://github.com/thibmo/ChattyVibes/wiki/Home) / [Util](https://github.com/thibmo/ChattyVibes/wiki/Util) / App/Flow Counter
+[Home](https://github.com/thibmo/ChattyVibes/wiki/Home) / [Util](https://github.com/thibmo/ChattyVibes/wiki/Util) / Comment
 ***
 
 Comments are used to add a note to a specific region.  
