@@ -1,5 +1,4 @@
 [Home](https://github.com/thibmo/ChattyVibes/wiki) / Events
-***
 
 Events are what make the graphs tick, events can be seen as "inputs" for the graph, as they are the start of an event-flow.
 
