@@ -1,4 +1,3 @@
-# Enum/CommercialLength
 ***
 [Home](https://github.com/thibmo/ChattyVibes/wiki/Home) / [Enum](https://github.com/thibmo/ChattyVibes/wiki/Enum) / CommercialLength
 ***
