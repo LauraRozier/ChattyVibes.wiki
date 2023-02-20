@@ -2,7 +2,7 @@
 [Home](https://github.com/thibmo/ChattyVibes/wiki/Home) / [Actions](https://github.com/thibmo/ChattyVibes/wiki/Actions) / Intiface / SendLinearCommand
 ***
 
-Send a linear, as in up and down motion, command to an Intiface connected device.  
+Send a linear, as in up and down motion, command to an Intiface connected device.
 
 ![image](https://user-images.githubusercontent.com/12035362/220199020-adda89d4-40aa-44a2-8fc7-aacf64c2515b.png)
 
