@@ -35,8 +35,6 @@ If there is anything you'd like to know, still, after reading through these page
   * []()
   * []()
 * [Branch](https://github.com/thibmo/ChattyVibes/wiki/Branch)
-  * []()
-  * []()
 * [Enum](https://github.com/thibmo/ChattyVibes/wiki/Enum)
   * []()
   * []()
