@@ -1,6 +1,6 @@
 [Home](https://github.com/thibmo/ChattyVibes/wiki/Home) / [Actions](https://github.com/thibmo/ChattyVibes/wiki/Actions) / Twitch / Slow Mode
 
-Send a Slow Mode command to the Twitch API.
+Send a Slow Mode command to the Twitch API.  
 **NOTE:** The total value of (Days + Hours + Minutes) must me lower then or equal to 1 day.
 
 ***
