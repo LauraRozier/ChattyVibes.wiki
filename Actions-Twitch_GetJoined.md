@@ -10,4 +10,4 @@ Send a Get Joined Channels command to the Twitch API.
 
 **Outputs:**
 1. Flow Out [EventFlow]
-2. Channels [Array<String>] The channels the program is currently joined in.
+2. Channels [Array\<String\>] The channels the program is currently joined in.
