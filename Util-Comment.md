@@ -1,4 +1,3 @@
-# Util/Comment
 ***
 [Home](https://github.com/thibmo/ChattyVibes/wiki/Home) / [Util](https://github.com/thibmo/ChattyVibes/wiki/Util) / Comment
 ***
