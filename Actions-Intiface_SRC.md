@@ -1,5 +1,5 @@
 ***
-[Home](https://github.com/thibmo/ChattyVibes/wiki/Home) / [Actions](https://github.com/thibmo/ChattyVibes/wiki/Actions) / Intiface / SendRotateCommand
+[Home](https://github.com/thibmo/ChattyVibes/wiki/Home) / [Actions](https://github.com/thibmo/ChattyVibes/wiki/Actions) / Intiface / Send Rotate Command
 ***
 
 Send a rotate command to an Intiface connected device.
