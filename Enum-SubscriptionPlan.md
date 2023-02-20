@@ -1,4 +1,3 @@
-# Enum/SubscriptionPlan
 ***
 [Home](https://github.com/thibmo/ChattyVibes/wiki/Home) / [Enum](https://github.com/thibmo/ChattyVibes/wiki/Enum) / SubscriptionPlan
 ***
