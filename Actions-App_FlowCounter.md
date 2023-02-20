@@ -1,6 +1,5 @@
-# Actions/App/Flow Counter
 ***
-[Home](https://github.com/thibmo/ChattyVibes/wiki/Home) / [Actions](https://github.com/thibmo/ChattyVibes/wiki/Actions) / App/Flow Counter
+[Home](https://github.com/thibmo/ChattyVibes/wiki/Home) / [Actions](https://github.com/thibmo/ChattyVibes/wiki/Actions) / App / Flow Counter
 ***
 
 This is a basic counter that counts the amount of times an event flow has been triggered.  
