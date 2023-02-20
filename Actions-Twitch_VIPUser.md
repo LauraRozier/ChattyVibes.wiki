@@ -8,6 +8,6 @@ Send a VIP User command to the Twitch API.
 **Inputs:**
 1. Flow In [EventFlow]
 2. Channel [String] The channel you wish to VIP a user for.
-2. Username [String] The username of the user you wish to VIP.
+3. Username [String] The username of the user you wish to VIP.
 
 **Outputs:**
