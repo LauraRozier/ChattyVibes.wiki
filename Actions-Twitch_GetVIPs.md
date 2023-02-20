@@ -11,4 +11,4 @@ Send a Get VIPs command to the Twitch API.
 
 **Outputs:**
 1. Flow Out [EventFlow]
-2. VIPs [Array<String>] The VIPs of the requested channel.
+2. VIPs [Array\<String\>] The VIPs of the requested channel.
