@@ -10,8 +10,8 @@ Send a Followers Only Mode command to the Twitch API.
 1. Flow In [EventFlow]
 2. Channel [String] The channel you wish to apply the Followers Only Mode setting to.
 3. Enabled [Bool] Whether or not the mode is active.
-4. Days [Int] The number of days the mode should be active for.
-5. Hours [Int] The number of hours the mode should be active for.
-6. Minutes [Int] The number of minutes the mode should be active for. 
+4. Days [Int] The number of days the user needs to be following for, to be able to chat.
+5. Hours [Int] The number of hours the user needs to be following for, to be able to chat.
+6. Minutes [Int] The number of minutes the user needs to be following for, to be able to chat.
 
 **Outputs:**
